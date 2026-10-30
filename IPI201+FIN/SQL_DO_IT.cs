@@ -11,6 +11,9 @@ namespace IPI201_FIN
         public static string Sql_conn;
         public static SqlConnection CON_all;
 
+
+
+
         public static void GetCon()
         {
             Form1 form = new Form1();

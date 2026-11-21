@@ -40,5 +40,10 @@ namespace IPI201_FIN
 
 
         }
+
+        private void btn_view_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

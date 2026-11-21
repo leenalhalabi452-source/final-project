@@ -46,113 +46,113 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Create_Procedures.cs" />
-    <Compile Include="Create_Tables.cs" />
-    <Compile Include="FirstAdminForm.cs">
+    <Compile Include="claas\Create_Procedures.cs" />
+    <Compile Include="claas\Create_Tables.cs" />
+    <Compile Include="from\FirstAdminForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FirstAdminForm.Designer.cs">
+    <Compile Include="from\FirstAdminForm.Designer.cs">
       <DependentUpon>FirstAdminForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="GetData.cs" />
-    <Compile Include="Insert.cs" />
-    <Compile Include="LoginInitializer.cs" />
-    <Compile Include="model.cs" />
-    <Compile Include="SQL_DO_IT.cs" />
-    <Compile Include="تسجيل الدخول.cs">
+    <Compile Include="claas\GetData.cs" />
+    <Compile Include="claas\Insert.cs" />
+    <Compile Include="claas\LoginInitializer.cs" />
+    <Compile Include="claas\model.cs" />
+    <Compile Include="claas\SQL_DO_IT.cs" />
+    <Compile Include="from\تسجيل الدخول.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="تسجيل الدخول.Designer.cs">
+    <Compile Include="from\تسجيل الدخول.Designer.cs">
       <DependentUpon>تسجيل الدخول.cs</DependentUpon>
     </Compile>
-    <Compile Include="انشاء مدير.cs">
+    <Compile Include="from\انشاء مدير.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="انشاء مدير.Designer.cs">
+    <Compile Include="from\انشاء مدير.Designer.cs">
       <DependentUpon>انشاء مدير.cs</DependentUpon>
     </Compile>
-    <Compile Include="واجهة مدير.cs">
+    <Compile Include="from\واجهة مدير.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="واجهة مدير.Designer.cs">
+    <Compile Include="from\واجهة مدير.Designer.cs">
       <DependentUpon>واجهة مدير.cs</DependentUpon>
     </Compile>
-    <Compile Include="استعلامات.cs">
+    <Compile Include="from\استعلامات.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="استعلامات.Designer.cs">
+    <Compile Include="from\استعلامات.Designer.cs">
       <DependentUpon>استعلامات.cs</DependentUpon>
     </Compile>
-    <Compile Include="الموارد البشرية.cs">
+    <Compile Include="from\الموارد البشرية.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="الموارد البشرية.Designer.cs">
+    <Compile Include="from\الموارد البشرية.Designer.cs">
       <DependentUpon>الموارد البشرية.cs</DependentUpon>
     </Compile>
-    <Compile Include="واجهة اشعة.cs">
+    <Compile Include="from\واجهة اشعة.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="واجهة اشعة.Designer.cs">
+    <Compile Include="from\واجهة اشعة.Designer.cs">
       <DependentUpon>واجهة اشعة.cs</DependentUpon>
     </Compile>
-    <Compile Include="عيادات.cs">
+    <Compile Include="from\عيادات.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="عيادات.Designer.cs">
+    <Compile Include="from\عيادات.Designer.cs">
       <DependentUpon>عيادات.cs</DependentUpon>
     </Compile>
-    <Compile Include="طلب الاجازة .cs">
+    <Compile Include="from\طلب الاجازة .cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include=".Designer.cs">
+    <Compile Include="from\.Designer.cs">
       <DependentUpon>طلب الاجازة .cs</DependentUpon>
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="طلب اجازة.cs">
+    <Compile Include="from\طلب اجازة.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="طلب اجازة.Designer.cs">
+    <Compile Include="from\طلب اجازة.Designer.cs">
       <DependentUpon>طلب اجازة.cs</DependentUpon>
     </Compile>
-    <Compile Include="نوع التعديل.cs">
+    <Compile Include="from\نوع التعديل.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="نوع التعديل.Designer.cs">
+    <Compile Include="from\نوع التعديل.Designer.cs">
       <DependentUpon>نوع التعديل.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="FirstAdminForm.resx">
+    <EmbeddedResource Include="from\FirstAdminForm.resx">
       <DependentUpon>FirstAdminForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="تسجيل الدخول.resx">
+    <EmbeddedResource Include="from\تسجيل الدخول.resx">
       <DependentUpon>تسجيل الدخول.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="انشاء مدير.resx">
+    <EmbeddedResource Include="from\انشاء مدير.resx">
       <DependentUpon>انشاء مدير.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="واجهة مدير.resx">
+    <EmbeddedResource Include="from\واجهة مدير.resx">
       <DependentUpon>واجهة مدير.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="استعلامات.resx">
+    <EmbeddedResource Include="from\استعلامات.resx">
       <DependentUpon>استعلامات.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="الموارد البشرية.resx">
+    <EmbeddedResource Include="from\الموارد البشرية.resx">
       <DependentUpon>الموارد البشرية.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="واجهة اشعة.resx">
+    <EmbeddedResource Include="from\واجهة اشعة.resx">
       <DependentUpon>واجهة اشعة.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="عيادات.resx">
+    <EmbeddedResource Include="from\عيادات.resx">
       <DependentUpon>عيادات.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="طلب الاجازة .resx">
+    <EmbeddedResource Include="from\طلب الاجازة .resx">
       <DependentUpon>طلب الاجازة .cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="طلب اجازة.resx">
+    <EmbeddedResource Include="from\طلب اجازة.resx">
       <DependentUpon>طلب اجازة.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="نوع التعديل.resx">
+    <EmbeddedResource Include="from\نوع التعديل.resx">
       <DependentUpon>نوع التعديل.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">

@@ -142,7 +142,7 @@
             this.lbl_logo_title.ForeColor = System.Drawing.Color.White;
             this.lbl_logo_title.Location = new System.Drawing.Point(50, 8);
             this.lbl_logo_title.Name = "lbl_logo_title";
-            this.lbl_logo_title.Size = new System.Drawing.Size(114, 20);
+            this.lbl_logo_title.Size = new System.Drawing.Size(99, 15);
             this.lbl_logo_title.TabIndex = 1;
             this.lbl_logo_title.Text = "مجمع عيادات طبية";
             // 
@@ -154,7 +154,7 @@
             this.lbl_logo_subtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(140)))), ((int)(((byte)(160)))), ((int)(((byte)(180)))));
             this.lbl_logo_subtitle.Location = new System.Drawing.Point(52, 30);
             this.lbl_logo_subtitle.Name = "lbl_logo_subtitle";
-            this.lbl_logo_subtitle.Size = new System.Drawing.Size(138, 15);
+            this.lbl_logo_subtitle.Size = new System.Drawing.Size(111, 12);
             this.lbl_logo_subtitle.TabIndex = 2;
             this.lbl_logo_subtitle.Text = "Medical Clinics Complex";
             // 
@@ -178,7 +178,7 @@
             this.lbl_xray_page_title.ForeColor = System.Drawing.Color.White;
             this.lbl_xray_page_title.Location = new System.Drawing.Point(345, 8);
             this.lbl_xray_page_title.Name = "lbl_xray_page_title";
-            this.lbl_xray_page_title.Size = new System.Drawing.Size(88, 25);
+            this.lbl_xray_page_title.Size = new System.Drawing.Size(86, 20);
             this.lbl_xray_page_title.TabIndex = 4;
             this.lbl_xray_page_title.Text = "قسم الأشعة";
             // 
@@ -190,7 +190,7 @@
             this.lbl_xray_page_subtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(140)))), ((int)(((byte)(160)))), ((int)(((byte)(180)))));
             this.lbl_xray_page_subtitle.Location = new System.Drawing.Point(347, 32);
             this.lbl_xray_page_subtitle.Name = "lbl_xray_page_subtitle";
-            this.lbl_xray_page_subtitle.Size = new System.Drawing.Size(126, 15);
+            this.lbl_xray_page_subtitle.Size = new System.Drawing.Size(104, 12);
             this.lbl_xray_page_subtitle.TabIndex = 5;
             this.lbl_xray_page_subtitle.Text = "Radiology Department";
             // 
@@ -225,7 +225,7 @@
             this.lbl_header_date.ForeColor = System.Drawing.Color.White;
             this.lbl_header_date.Location = new System.Drawing.Point(15, 5);
             this.lbl_header_date.Name = "lbl_header_date";
-            this.lbl_header_date.Size = new System.Drawing.Size(74, 19);
+            this.lbl_header_date.Size = new System.Drawing.Size(63, 13);
             this.lbl_header_date.TabIndex = 1;
             this.lbl_header_date.Text = "2025-09-27";
             // 
@@ -237,7 +237,7 @@
             this.lbl_header_day.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(140)))), ((int)(((byte)(160)))), ((int)(((byte)(180)))));
             this.lbl_header_day.Location = new System.Drawing.Point(35, 22);
             this.lbl_header_day.Name = "lbl_header_day";
-            this.lbl_header_day.Size = new System.Drawing.Size(39, 15);
+            this.lbl_header_day.Size = new System.Drawing.Size(31, 12);
             this.lbl_header_day.TabIndex = 2;
             this.lbl_header_day.Text = "السبت";
             // 
@@ -273,7 +273,7 @@
             this.lbl_header_doctor_name.ForeColor = System.Drawing.Color.White;
             this.lbl_header_doctor_name.Location = new System.Drawing.Point(45, 5);
             this.lbl_header_doctor_name.Name = "lbl_header_doctor_name";
-            this.lbl_header_doctor_name.Size = new System.Drawing.Size(86, 19);
+            this.lbl_header_doctor_name.Size = new System.Drawing.Size(67, 13);
             this.lbl_header_doctor_name.TabIndex = 1;
             this.lbl_header_doctor_name.Text = "د. أحمد محمد";
             // 
@@ -285,7 +285,7 @@
             this.lbl_header_doctor_spec.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(140)))), ((int)(((byte)(160)))), ((int)(((byte)(180)))));
             this.lbl_header_doctor_spec.Location = new System.Drawing.Point(60, 22);
             this.lbl_header_doctor_spec.Name = "lbl_header_doctor_spec";
-            this.lbl_header_doctor_spec.Size = new System.Drawing.Size(56, 15);
+            this.lbl_header_doctor_spec.Size = new System.Drawing.Size(46, 12);
             this.lbl_header_doctor_spec.TabIndex = 2;
             this.lbl_header_doctor_spec.Text = "طبيب عام";
             // 
@@ -339,7 +339,7 @@
             this.lbl_sidebar_title.ForeColor = System.Drawing.Color.White;
             this.lbl_sidebar_title.Location = new System.Drawing.Point(40, 12);
             this.lbl_sidebar_title.Name = "lbl_sidebar_title";
-            this.lbl_sidebar_title.Size = new System.Drawing.Size(57, 20);
+            this.lbl_sidebar_title.Size = new System.Drawing.Size(50, 15);
             this.lbl_sidebar_title.TabIndex = 1;
             this.lbl_sidebar_title.Text = "الإجراءات";
             // 
@@ -376,7 +376,7 @@
             this.lbl_side_view_text.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
             this.lbl_side_view_text.Location = new System.Drawing.Point(30, 10);
             this.lbl_side_view_text.Name = "lbl_side_view_text";
-            this.lbl_side_view_text.Size = new System.Drawing.Size(87, 19);
+            this.lbl_side_view_text.Size = new System.Drawing.Size(69, 13);
             this.lbl_side_view_text.TabIndex = 1;
             this.lbl_side_view_text.Text = "عرض الصورة";
             // 
@@ -424,7 +424,7 @@
             this.lbl_side_print_text.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(200)))), ((int)(((byte)(220)))), ((int)(((byte)(240)))));
             this.lbl_side_print_text.Location = new System.Drawing.Point(65, 10);
             this.lbl_side_print_text.Name = "lbl_side_print_text";
-            this.lbl_side_print_text.Size = new System.Drawing.Size(45, 19);
+            this.lbl_side_print_text.Size = new System.Drawing.Size(35, 13);
             this.lbl_side_print_text.TabIndex = 1;
             this.lbl_side_print_text.Text = "طباعة";
             // 
@@ -473,7 +473,7 @@
             this.lbl_side_save_text.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(200)))), ((int)(((byte)(220)))), ((int)(((byte)(240)))));
             this.lbl_side_save_text.Location = new System.Drawing.Point(70, 10);
             this.lbl_side_save_text.Name = "lbl_side_save_text";
-            this.lbl_side_save_text.Size = new System.Drawing.Size(36, 19);
+            this.lbl_side_save_text.Size = new System.Drawing.Size(28, 13);
             this.lbl_side_save_text.TabIndex = 1;
             this.lbl_side_save_text.Text = "حفظ";
             // 
@@ -522,7 +522,7 @@
             this.lbl_side_send_text.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(200)))), ((int)(((byte)(220)))), ((int)(((byte)(240)))));
             this.lbl_side_send_text.Location = new System.Drawing.Point(35, 10);
             this.lbl_side_send_text.Name = "lbl_side_send_text";
-            this.lbl_side_send_text.Size = new System.Drawing.Size(92, 19);
+            this.lbl_side_send_text.Size = new System.Drawing.Size(71, 13);
             this.lbl_side_send_text.TabIndex = 1;
             this.lbl_side_send_text.Text = "إرسال للطبيب";
             // 
@@ -571,7 +571,7 @@
             this.lbl_side_add_text.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
             this.lbl_side_add_text.Location = new System.Drawing.Point(35, 10);
             this.lbl_side_add_text.Name = "lbl_side_add_text";
-            this.lbl_side_add_text.Size = new System.Drawing.Size(82, 19);
+            this.lbl_side_add_text.Size = new System.Drawing.Size(66, 13);
             this.lbl_side_add_text.TabIndex = 1;
             this.lbl_side_add_text.Text = "إضافة صورة";
             // 
@@ -646,7 +646,7 @@
             this.lbl_content_title.ForeColor = System.Drawing.Color.White;
             this.lbl_content_title.Location = new System.Drawing.Point(550, 10);
             this.lbl_content_title.Name = "lbl_content_title";
-            this.lbl_content_title.Size = new System.Drawing.Size(82, 20);
+            this.lbl_content_title.Size = new System.Drawing.Size(80, 19);
             this.lbl_content_title.TabIndex = 1;
             this.lbl_content_title.Text = "قسم الأشعة";
             // 
@@ -658,7 +658,7 @@
             this.lbl_content_subtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(140)))), ((int)(((byte)(160)))), ((int)(((byte)(180)))));
             this.lbl_content_subtitle.Location = new System.Drawing.Point(510, 32);
             this.lbl_content_subtitle.Name = "lbl_content_subtitle";
-            this.lbl_content_subtitle.Size = new System.Drawing.Size(151, 15);
+            this.lbl_content_subtitle.Size = new System.Drawing.Size(125, 12);
             this.lbl_content_subtitle.TabIndex = 2;
             this.lbl_content_subtitle.Text = "نظام التصوير بالأشعة السينية";
             // 
@@ -682,7 +682,7 @@
             this.lbl_content_employee.ForeColor = System.Drawing.Color.White;
             this.lbl_content_employee.Location = new System.Drawing.Point(25, 18);
             this.lbl_content_employee.Name = "lbl_content_employee";
-            this.lbl_content_employee.Size = new System.Drawing.Size(91, 19);
+            this.lbl_content_employee.Size = new System.Drawing.Size(70, 13);
             this.lbl_content_employee.TabIndex = 4;
             this.lbl_content_employee.Text = "اسم الموظف:";
             // 
@@ -738,7 +738,7 @@
             this.lbl_card_1_text.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(200)))), ((int)(((byte)(230)))));
             this.lbl_card_1_text.Location = new System.Drawing.Point(80, 3);
             this.lbl_card_1_text.Name = "lbl_card_1_text";
-            this.lbl_card_1_text.Size = new System.Drawing.Size(66, 19);
+            this.lbl_card_1_text.Size = new System.Drawing.Size(55, 13);
             this.lbl_card_1_text.TabIndex = 1;
             this.lbl_card_1_text.Text = "أشعة عظم";
             // 
@@ -772,7 +772,7 @@
             // 
             this.pic_card_2.BackColor = System.Drawing.Color.Black;
             this.pic_card_2.BackgroundImage = global::IPI201_FIN.Properties.Resources.WhatsApp_Image_2026_09_28_at_12_57_41_PM;
-            this.pic_card_2.Location = new System.Drawing.Point(10, -55);
+            this.pic_card_2.Location = new System.Drawing.Point(17, -55);
             this.pic_card_2.Name = "pic_card_2";
             this.pic_card_2.Size = new System.Drawing.Size(200, 300);
             this.pic_card_2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -809,7 +809,7 @@
             this.lbl_card_2_text.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(200)))), ((int)(((byte)(230)))));
             this.lbl_card_2_text.Location = new System.Drawing.Point(80, 3);
             this.lbl_card_2_text.Name = "lbl_card_2_text";
-            this.lbl_card_2_text.Size = new System.Drawing.Size(61, 19);
+            this.lbl_card_2_text.Size = new System.Drawing.Size(51, 13);
             this.lbl_card_2_text.TabIndex = 1;
             this.lbl_card_2_text.Text = "أشعة عين";
             // 
@@ -867,7 +867,7 @@
             this.lbl_card_3_text.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(200)))), ((int)(((byte)(230)))));
             this.lbl_card_3_text.Location = new System.Drawing.Point(60, 3);
             this.lbl_card_3_text.Name = "lbl_card_3_text";
-            this.lbl_card_3_text.Size = new System.Drawing.Size(84, 19);
+            this.lbl_card_3_text.Size = new System.Drawing.Size(68, 13);
             this.lbl_card_3_text.TabIndex = 1;
             this.lbl_card_3_text.Text = "أشعة هضمية";
             // 
@@ -892,7 +892,7 @@
             // 
             // Form5
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(8)))), ((int)(((byte)(12)))), ((int)(((byte)(22)))));
             this.ClientSize = new System.Drawing.Size(900, 600);

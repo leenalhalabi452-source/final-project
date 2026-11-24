@@ -22,6 +22,7 @@
             this.lbl_icon_user = new System.Windows.Forms.Label();
             this.lbl_icon_logo = new System.Windows.Forms.Label();
             this.panelMain = new System.Windows.Forms.Panel();
+            this.dataGridView1 = new System.Windows.Forms.DataGridView();
             this.btn_view = new System.Windows.Forms.Button();
             this.btn_schedule = new System.Windows.Forms.Button();
             this.btn_leave_requests = new System.Windows.Forms.Button();
@@ -32,6 +33,8 @@
             this.btn_delete = new System.Windows.Forms.Button();
             this.btn_approve_leave = new System.Windows.Forms.Button();
             this.panelTop.SuspendLayout();
+            this.panelMain.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
             // panelTop
@@ -41,11 +44,11 @@
             this.panelTop.Controls.Add(this.lbl_hospital_name);
             this.panelTop.Controls.Add(this.lbl_employee_name);
             this.panelTop.Controls.Add(this.lbl_icon_user);
-            this.panelTop.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panelTop.Location = new System.Drawing.Point(0, 0);
+            this.panelTop.Controls.Add(this.lbl_icon_logo);
+            this.panelTop.Location = new System.Drawing.Point(2, 0);
             this.panelTop.Margin = new System.Windows.Forms.Padding(2);
             this.panelTop.Name = "panelTop";
-            this.panelTop.Size = new System.Drawing.Size(750, 89);
+            this.panelTop.Size = new System.Drawing.Size(698, 89);
             this.panelTop.TabIndex = 0;
             // 
             // lbl_subtitle
@@ -54,7 +57,7 @@
             this.lbl_subtitle.BackColor = System.Drawing.Color.Transparent;
             this.lbl_subtitle.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.lbl_subtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(150)))), ((int)(((byte)(180)))), ((int)(((byte)(220)))));
-            this.lbl_subtitle.Location = new System.Drawing.Point(498, 61);
+            this.lbl_subtitle.Location = new System.Drawing.Point(364, 61);
             this.lbl_subtitle.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lbl_subtitle.Name = "lbl_subtitle";
             this.lbl_subtitle.Size = new System.Drawing.Size(283, 19);
@@ -67,7 +70,7 @@
             this.lbl_hospital_name.BackColor = System.Drawing.Color.Transparent;
             this.lbl_hospital_name.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.lbl_hospital_name.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(200)))), ((int)(((byte)(220)))), ((int)(((byte)(255)))));
-            this.lbl_hospital_name.Location = new System.Drawing.Point(101, 12);
+            this.lbl_hospital_name.Location = new System.Drawing.Point(169, 24);
             this.lbl_hospital_name.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lbl_hospital_name.Name = "lbl_hospital_name";
             this.lbl_hospital_name.Size = new System.Drawing.Size(180, 25);
@@ -80,7 +83,7 @@
             this.lbl_employee_name.BackColor = System.Drawing.Color.Transparent;
             this.lbl_employee_name.Font = new System.Drawing.Font("Segoe UI", 22F, System.Drawing.FontStyle.Bold);
             this.lbl_employee_name.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(215)))), ((int)(((byte)(0)))));
-            this.lbl_employee_name.Location = new System.Drawing.Point(460, 12);
+            this.lbl_employee_name.Location = new System.Drawing.Point(412, 8);
             this.lbl_employee_name.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lbl_employee_name.Name = "lbl_employee_name";
             this.lbl_employee_name.Size = new System.Drawing.Size(199, 41);
@@ -94,12 +97,13 @@
             this.lbl_icon_user.BackColor = System.Drawing.Color.Transparent;
             this.lbl_icon_user.Font = new System.Drawing.Font("Segoe UI Emoji", 24F);
             this.lbl_icon_user.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(215)))), ((int)(((byte)(0)))));
-            this.lbl_icon_user.Location = new System.Drawing.Point(704, 7);
+            this.lbl_icon_user.Location = new System.Drawing.Point(632, 9);
             this.lbl_icon_user.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lbl_icon_user.Name = "lbl_icon_user";
             this.lbl_icon_user.Size = new System.Drawing.Size(56, 43);
             this.lbl_icon_user.TabIndex = 4;
             this.lbl_icon_user.Text = "👤";
+            this.lbl_icon_user.Click += new System.EventHandler(this.lbl_icon_user_Click);
             // 
             // lbl_icon_logo
             // 
@@ -107,7 +111,7 @@
             this.lbl_icon_logo.BackColor = System.Drawing.Color.Transparent;
             this.lbl_icon_logo.Font = new System.Drawing.Font("Segoe UI Emoji", 30F);
             this.lbl_icon_logo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(200)))), ((int)(((byte)(255)))));
-            this.lbl_icon_logo.Location = new System.Drawing.Point(668, 12);
+            this.lbl_icon_logo.Location = new System.Drawing.Point(53, 12);
             this.lbl_icon_logo.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lbl_icon_logo.Name = "lbl_icon_logo";
             this.lbl_icon_logo.Size = new System.Drawing.Size(77, 53);
@@ -118,11 +122,20 @@
             // 
             this.panelMain.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(30)))), ((int)(((byte)(65)))));
             this.panelMain.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panelMain.Location = new System.Drawing.Point(22, 102);
+            this.panelMain.Controls.Add(this.dataGridView1);
+            this.panelMain.Location = new System.Drawing.Point(2, 102);
             this.panelMain.Margin = new System.Windows.Forms.Padding(2);
             this.panelMain.Name = "panelMain";
             this.panelMain.Size = new System.Drawing.Size(526, 441);
             this.panelMain.TabIndex = 8;
+            // 
+            // dataGridView1
+            // 
+            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridView1.Location = new System.Drawing.Point(14, 11);
+            this.dataGridView1.Name = "dataGridView1";
+            this.dataGridView1.Size = new System.Drawing.Size(493, 310);
+            this.dataGridView1.TabIndex = 0;
             // 
             // btn_view
             // 
@@ -133,7 +146,7 @@
             this.btn_view.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_view.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.btn_view.ForeColor = System.Drawing.Color.White;
-            this.btn_view.Location = new System.Drawing.Point(570, 93);
+            this.btn_view.Location = new System.Drawing.Point(550, 93);
             this.btn_view.Margin = new System.Windows.Forms.Padding(2);
             this.btn_view.Name = "btn_view";
             this.btn_view.Size = new System.Drawing.Size(150, 41);
@@ -151,7 +164,7 @@
             this.btn_schedule.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_schedule.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.btn_schedule.ForeColor = System.Drawing.Color.White;
-            this.btn_schedule.Location = new System.Drawing.Point(570, 142);
+            this.btn_schedule.Location = new System.Drawing.Point(550, 142);
             this.btn_schedule.Margin = new System.Windows.Forms.Padding(2);
             this.btn_schedule.Name = "btn_schedule";
             this.btn_schedule.Size = new System.Drawing.Size(150, 41);
@@ -168,7 +181,7 @@
             this.btn_leave_requests.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_leave_requests.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.btn_leave_requests.ForeColor = System.Drawing.Color.White;
-            this.btn_leave_requests.Location = new System.Drawing.Point(570, 191);
+            this.btn_leave_requests.Location = new System.Drawing.Point(550, 191);
             this.btn_leave_requests.Margin = new System.Windows.Forms.Padding(2);
             this.btn_leave_requests.Name = "btn_leave_requests";
             this.btn_leave_requests.Size = new System.Drawing.Size(150, 41);
@@ -185,7 +198,7 @@
             this.btn_appointments.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_appointments.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.btn_appointments.ForeColor = System.Drawing.Color.White;
-            this.btn_appointments.Location = new System.Drawing.Point(570, 240);
+            this.btn_appointments.Location = new System.Drawing.Point(550, 240);
             this.btn_appointments.Margin = new System.Windows.Forms.Padding(2);
             this.btn_appointments.Name = "btn_appointments";
             this.btn_appointments.Size = new System.Drawing.Size(150, 41);
@@ -202,7 +215,7 @@
             this.btn_view_2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_view_2.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.btn_view_2.ForeColor = System.Drawing.Color.White;
-            this.btn_view_2.Location = new System.Drawing.Point(570, 288);
+            this.btn_view_2.Location = new System.Drawing.Point(550, 288);
             this.btn_view_2.Margin = new System.Windows.Forms.Padding(2);
             this.btn_view_2.Name = "btn_view_2";
             this.btn_view_2.Size = new System.Drawing.Size(150, 41);
@@ -219,7 +232,7 @@
             this.btn_add.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_add.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.btn_add.ForeColor = System.Drawing.Color.White;
-            this.btn_add.Location = new System.Drawing.Point(570, 337);
+            this.btn_add.Location = new System.Drawing.Point(550, 337);
             this.btn_add.Margin = new System.Windows.Forms.Padding(2);
             this.btn_add.Name = "btn_add";
             this.btn_add.Size = new System.Drawing.Size(150, 41);
@@ -236,7 +249,7 @@
             this.btn_edit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_edit.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.btn_edit.ForeColor = System.Drawing.Color.White;
-            this.btn_edit.Location = new System.Drawing.Point(570, 386);
+            this.btn_edit.Location = new System.Drawing.Point(550, 386);
             this.btn_edit.Margin = new System.Windows.Forms.Padding(2);
             this.btn_edit.Name = "btn_edit";
             this.btn_edit.Size = new System.Drawing.Size(150, 41);
@@ -253,7 +266,7 @@
             this.btn_delete.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_delete.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.btn_delete.ForeColor = System.Drawing.Color.White;
-            this.btn_delete.Location = new System.Drawing.Point(570, 435);
+            this.btn_delete.Location = new System.Drawing.Point(550, 435);
             this.btn_delete.Margin = new System.Windows.Forms.Padding(2);
             this.btn_delete.Name = "btn_delete";
             this.btn_delete.Size = new System.Drawing.Size(150, 41);
@@ -270,7 +283,7 @@
             this.btn_approve_leave.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_approve_leave.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.btn_approve_leave.ForeColor = System.Drawing.Color.White;
-            this.btn_approve_leave.Location = new System.Drawing.Point(570, 483);
+            this.btn_approve_leave.Location = new System.Drawing.Point(550, 483);
             this.btn_approve_leave.Margin = new System.Windows.Forms.Padding(2);
             this.btn_approve_leave.Name = "btn_approve_leave";
             this.btn_approve_leave.Size = new System.Drawing.Size(150, 41);
@@ -283,7 +296,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(8)))), ((int)(((byte)(15)))), ((int)(((byte)(40)))));
-            this.ClientSize = new System.Drawing.Size(750, 552);
+            this.ClientSize = new System.Drawing.Size(709, 552);
             this.Controls.Add(this.btn_approve_leave);
             this.Controls.Add(this.btn_delete);
             this.Controls.Add(this.btn_edit);
@@ -294,7 +307,6 @@
             this.Controls.Add(this.btn_schedule);
             this.Controls.Add(this.btn_view);
             this.Controls.Add(this.panelMain);
-            this.Controls.Add(this.lbl_icon_logo);
             this.Controls.Add(this.panelTop);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Margin = new System.Windows.Forms.Padding(2);
@@ -307,8 +319,9 @@
             this.Load += new System.EventHandler(this.Form2_Load_1);
             this.panelTop.ResumeLayout(false);
             this.panelTop.PerformLayout();
+            this.panelMain.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -330,5 +343,6 @@
         private System.Windows.Forms.Button btn_edit;
         private System.Windows.Forms.Button btn_delete;
         private System.Windows.Forms.Button btn_approve_leave;
+        private System.Windows.Forms.DataGridView dataGridView1;
     }
 }

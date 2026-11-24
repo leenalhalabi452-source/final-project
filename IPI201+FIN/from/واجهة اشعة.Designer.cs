@@ -317,7 +317,6 @@
             this.pnl_xray_sidebar.Name = "pnl_xray_sidebar";
             this.pnl_xray_sidebar.Size = new System.Drawing.Size(170, 545);
             this.pnl_xray_sidebar.TabIndex = 1;
-            this.pnl_xray_sidebar.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl_xray_sidebar_Paint);
             // 
             // lbl_sidebar_icon
             // 
@@ -366,7 +365,6 @@
             this.lbl_side_view_icon.TabIndex = 0;
             this.lbl_side_view_icon.Text = "🖼";
             this.lbl_side_view_icon.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lbl_side_view_icon.Click += new System.EventHandler(this.lbl_side_view_icon_Click);
             // 
             // lbl_side_view_text
             // 
@@ -463,7 +461,6 @@
             this.lbl_side_save_icon.TabIndex = 0;
             this.lbl_side_save_icon.Text = "💾";
             this.lbl_side_save_icon.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lbl_side_save_icon.Click += new System.EventHandler(this.lbl_side_save_icon_Click);
             // 
             // lbl_side_save_text
             // 
@@ -512,7 +509,6 @@
             this.lbl_side_send_icon.TabIndex = 0;
             this.lbl_side_send_icon.Text = "✉";
             this.lbl_side_send_icon.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lbl_side_send_icon.Click += new System.EventHandler(this.lbl_side_send_icon_Click);
             // 
             // lbl_side_send_text
             // 
@@ -561,7 +557,6 @@
             this.lbl_side_add_icon.TabIndex = 0;
             this.lbl_side_add_icon.Text = "🖼";
             this.lbl_side_add_icon.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lbl_side_add_icon.Click += new System.EventHandler(this.lbl_side_add_icon_Click);
             // 
             // lbl_side_add_text
             // 
@@ -701,9 +696,9 @@
             // 
             this.pic_card_1.BackColor = System.Drawing.Color.Black;
             this.pic_card_1.BackgroundImage = global::IPI201_FIN.Properties.Resources.WhatsApp_Image_2026_09_28_at_12_57_41_PM__1_;
-            this.pic_card_1.Location = new System.Drawing.Point(-25, -10);
+            this.pic_card_1.Location = new System.Drawing.Point(10, 15);
             this.pic_card_1.Name = "pic_card_1";
-            this.pic_card_1.Size = new System.Drawing.Size(270, 270);
+            this.pic_card_1.Size = new System.Drawing.Size(200, 219);
             this.pic_card_1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pic_card_1.TabIndex = 0;
             this.pic_card_1.TabStop = false;
@@ -772,9 +767,9 @@
             // 
             this.pic_card_2.BackColor = System.Drawing.Color.Black;
             this.pic_card_2.BackgroundImage = global::IPI201_FIN.Properties.Resources.WhatsApp_Image_2026_09_28_at_12_57_41_PM;
-            this.pic_card_2.Location = new System.Drawing.Point(17, -55);
+            this.pic_card_2.Location = new System.Drawing.Point(10, 15);
             this.pic_card_2.Name = "pic_card_2";
-            this.pic_card_2.Size = new System.Drawing.Size(200, 300);
+            this.pic_card_2.Size = new System.Drawing.Size(200, 219);
             this.pic_card_2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pic_card_2.TabIndex = 0;
             this.pic_card_2.TabStop = false;
@@ -843,9 +838,9 @@
             // 
             this.pic_card_3.BackColor = System.Drawing.Color.Black;
             this.pic_card_3.BackgroundImage = global::IPI201_FIN.Properties.Resources.WhatsApp_Image_2026_09_28_at_12_57_40_PM;
-            this.pic_card_3.Location = new System.Drawing.Point(-25, -30);
+            this.pic_card_3.Location = new System.Drawing.Point(10, 15);
             this.pic_card_3.Name = "pic_card_3";
-            this.pic_card_3.Size = new System.Drawing.Size(270, 270);
+            this.pic_card_3.Size = new System.Drawing.Size(200, 219);
             this.pic_card_3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pic_card_3.TabIndex = 0;
             this.pic_card_3.TabStop = false;
@@ -906,7 +901,6 @@
             this.RightToLeftLayout = true;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "قسم الأشعة";
-            this.Load += new System.EventHandler(this.Form5_Load);
             this.pnl_xray_header.ResumeLayout(false);
             this.pnl_xray_header.PerformLayout();
             this.pnl_header_date.ResumeLayout(false);

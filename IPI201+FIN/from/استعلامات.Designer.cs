@@ -102,10 +102,9 @@
             this.pnl_inquiry_header.Controls.Add(this.lbl_inquiry_date_icon);
             this.pnl_inquiry_header.Controls.Add(this.lbl_inquiry_date);
             this.pnl_inquiry_header.Controls.Add(this.goldLine);
-            this.pnl_inquiry_header.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnl_inquiry_header.Location = new System.Drawing.Point(0, 0);
+            this.pnl_inquiry_header.Location = new System.Drawing.Point(3, 1);
             this.pnl_inquiry_header.Name = "pnl_inquiry_header";
-            this.pnl_inquiry_header.Size = new System.Drawing.Size(1000, 70);
+            this.pnl_inquiry_header.Size = new System.Drawing.Size(970, 70);
             this.pnl_inquiry_header.TabIndex = 0;
             this.pnl_inquiry_header.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl_inquiry_header_Paint);
             // 
@@ -129,7 +128,7 @@
             this.lbl_inquiry_page_title.ForeColor = System.Drawing.Color.White;
             this.lbl_inquiry_page_title.Location = new System.Drawing.Point(80, 12);
             this.lbl_inquiry_page_title.Name = "lbl_inquiry_page_title";
-            this.lbl_inquiry_page_title.Size = new System.Drawing.Size(160, 25);
+            this.lbl_inquiry_page_title.Size = new System.Drawing.Size(156, 25);
             this.lbl_inquiry_page_title.TabIndex = 1;
             this.lbl_inquiry_page_title.Text = "واجهة الاستعلامات";
             // 
@@ -199,7 +198,7 @@
             this.goldLine.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.goldLine.Location = new System.Drawing.Point(0, 68);
             this.goldLine.Name = "goldLine";
-            this.goldLine.Size = new System.Drawing.Size(1000, 2);
+            this.goldLine.Size = new System.Drawing.Size(970, 2);
             this.goldLine.TabIndex = 7;
             // 
             // pnl_inquiry_sidebar
@@ -211,10 +210,9 @@
             this.pnl_inquiry_sidebar.Controls.Add(this.pnl_inquiry_btn_book);
             this.pnl_inquiry_sidebar.Controls.Add(this.pnl_inquiry_btn_schedule);
             this.pnl_inquiry_sidebar.Controls.Add(this.lbl_inquiry_sidebar_caduceus);
-            this.pnl_inquiry_sidebar.Dock = System.Windows.Forms.DockStyle.Right;
-            this.pnl_inquiry_sidebar.Location = new System.Drawing.Point(820, 70);
+            this.pnl_inquiry_sidebar.Location = new System.Drawing.Point(793, 71);
             this.pnl_inquiry_sidebar.Name = "pnl_inquiry_sidebar";
-            this.pnl_inquiry_sidebar.Size = new System.Drawing.Size(180, 610);
+            this.pnl_inquiry_sidebar.Size = new System.Drawing.Size(180, 560);
             this.pnl_inquiry_sidebar.TabIndex = 1;
             // 
             // lbl_inquiry_sidebar_title
@@ -273,7 +271,7 @@
             this.lbl_inquiry_btn_file_text.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(210)))), ((int)(((byte)(230)))), ((int)(((byte)(220)))));
             this.lbl_inquiry_btn_file_text.Location = new System.Drawing.Point(45, 22);
             this.lbl_inquiry_btn_file_text.Name = "lbl_inquiry_btn_file_text";
-            this.lbl_inquiry_btn_file_text.Size = new System.Drawing.Size(78, 19);
+            this.lbl_inquiry_btn_file_text.Size = new System.Drawing.Size(79, 19);
             this.lbl_inquiry_btn_file_text.TabIndex = 1;
             this.lbl_inquiry_btn_file_text.Text = "إملاء إضبارة";
             // 
@@ -321,7 +319,7 @@
             this.lbl_inquiry_btn_book_text.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(210)))), ((int)(((byte)(230)))), ((int)(((byte)(220)))));
             this.lbl_inquiry_btn_book_text.Location = new System.Drawing.Point(55, 22);
             this.lbl_inquiry_btn_book_text.Name = "lbl_inquiry_btn_book_text";
-            this.lbl_inquiry_btn_book_text.Size = new System.Drawing.Size(69, 19);
+            this.lbl_inquiry_btn_book_text.Size = new System.Drawing.Size(65, 19);
             this.lbl_inquiry_btn_book_text.TabIndex = 1;
             this.lbl_inquiry_btn_book_text.Text = "حجز موعد";
             // 
@@ -369,7 +367,7 @@
             this.lbl_inquiry_btn_schedule_text.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(215)))), ((int)(((byte)(235)))), ((int)(((byte)(225)))));
             this.lbl_inquiry_btn_schedule_text.Location = new System.Drawing.Point(35, 22);
             this.lbl_inquiry_btn_schedule_text.Name = "lbl_inquiry_btn_schedule_text";
-            this.lbl_inquiry_btn_schedule_text.Size = new System.Drawing.Size(90, 19);
+            this.lbl_inquiry_btn_schedule_text.Size = new System.Drawing.Size(94, 19);
             this.lbl_inquiry_btn_schedule_text.TabIndex = 1;
             this.lbl_inquiry_btn_schedule_text.Text = "جدول العيادات";
             this.lbl_inquiry_btn_schedule_text.Click += new System.EventHandler(this.lbl_inquiry_btn_schedule_text_Click);
@@ -407,10 +405,9 @@
             this.pnl_inquiry_content.Controls.Add(this.pnl_inquiry_card_2);
             this.pnl_inquiry_content.Controls.Add(this.pnl_inquiry_card_3);
             this.pnl_inquiry_content.Controls.Add(this.pnl_inquiry_big_card);
-            this.pnl_inquiry_content.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnl_inquiry_content.Location = new System.Drawing.Point(0, 70);
+            this.pnl_inquiry_content.Location = new System.Drawing.Point(3, 71);
             this.pnl_inquiry_content.Name = "pnl_inquiry_content";
-            this.pnl_inquiry_content.Size = new System.Drawing.Size(820, 610);
+            this.pnl_inquiry_content.Size = new System.Drawing.Size(790, 560);
             this.pnl_inquiry_content.TabIndex = 2;
             // 
             // pnl_inquiry_content_header
@@ -421,7 +418,7 @@
             this.pnl_inquiry_content_header.Controls.Add(this.lbl_inquiry_content_subtitle);
             this.pnl_inquiry_content_header.Location = new System.Drawing.Point(20, 15);
             this.pnl_inquiry_content_header.Name = "pnl_inquiry_content_header";
-            this.pnl_inquiry_content_header.Size = new System.Drawing.Size(780, 60);
+            this.pnl_inquiry_content_header.Size = new System.Drawing.Size(770, 60);
             this.pnl_inquiry_content_header.TabIndex = 0;
             // 
             // lbl_inquiry_content_icon
@@ -506,7 +503,7 @@
             this.lbl_inquiry_card_1_value.ForeColor = System.Drawing.Color.White;
             this.lbl_inquiry_card_1_value.Location = new System.Drawing.Point(100, 60);
             this.lbl_inquiry_card_1_value.Name = "lbl_inquiry_card_1_value";
-            this.lbl_inquiry_card_1_value.Size = new System.Drawing.Size(55, 65);
+            this.lbl_inquiry_card_1_value.Size = new System.Drawing.Size(56, 65);
             this.lbl_inquiry_card_1_value.TabIndex = 2;
             this.lbl_inquiry_card_1_value.Text = "0";
             // 
@@ -585,7 +582,7 @@
             this.lbl_inquiry_card_2_value.ForeColor = System.Drawing.Color.White;
             this.lbl_inquiry_card_2_value.Location = new System.Drawing.Point(100, 60);
             this.lbl_inquiry_card_2_value.Name = "lbl_inquiry_card_2_value";
-            this.lbl_inquiry_card_2_value.Size = new System.Drawing.Size(55, 65);
+            this.lbl_inquiry_card_2_value.Size = new System.Drawing.Size(56, 65);
             this.lbl_inquiry_card_2_value.TabIndex = 2;
             this.lbl_inquiry_card_2_value.Text = "0";
             // 
@@ -664,7 +661,7 @@
             this.lbl_inquiry_card_3_value.ForeColor = System.Drawing.Color.White;
             this.lbl_inquiry_card_3_value.Location = new System.Drawing.Point(100, 60);
             this.lbl_inquiry_card_3_value.Name = "lbl_inquiry_card_3_value";
-            this.lbl_inquiry_card_3_value.Size = new System.Drawing.Size(55, 65);
+            this.lbl_inquiry_card_3_value.Size = new System.Drawing.Size(56, 65);
             this.lbl_inquiry_card_3_value.TabIndex = 2;
             this.lbl_inquiry_card_3_value.Text = "0";
             // 
@@ -732,7 +729,7 @@
             this.lbl_inquiry_big_title.ForeColor = System.Drawing.Color.White;
             this.lbl_inquiry_big_title.Location = new System.Drawing.Point(480, 16);
             this.lbl_inquiry_big_title.Name = "lbl_inquiry_big_title";
-            this.lbl_inquiry_big_title.Size = new System.Drawing.Size(208, 32);
+            this.lbl_inquiry_big_title.Size = new System.Drawing.Size(207, 32);
             this.lbl_inquiry_big_title.TabIndex = 1;
             this.lbl_inquiry_big_title.Text = "ملخص الاستعلامات";
             // 
@@ -744,7 +741,7 @@
             this.lbl_inquiry_big_subtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(180)))), ((int)(((byte)(155)))));
             this.lbl_inquiry_big_subtitle.Location = new System.Drawing.Point(480, 60);
             this.lbl_inquiry_big_subtitle.Name = "lbl_inquiry_big_subtitle";
-            this.lbl_inquiry_big_subtitle.Size = new System.Drawing.Size(233, 19);
+            this.lbl_inquiry_big_subtitle.Size = new System.Drawing.Size(254, 19);
             this.lbl_inquiry_big_subtitle.TabIndex = 2;
             this.lbl_inquiry_big_subtitle.Text = "نظرة تفصيلية على المواعيد والاستعلامات";
             // 
@@ -756,7 +753,7 @@
             this.lbl_inquiry_big_stat1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(200)))), ((int)(((byte)(220)))), ((int)(((byte)(210)))));
             this.lbl_inquiry_big_stat1.Location = new System.Drawing.Point(480, 120);
             this.lbl_inquiry_big_stat1.Name = "lbl_inquiry_big_stat1";
-            this.lbl_inquiry_big_stat1.Size = new System.Drawing.Size(198, 21);
+            this.lbl_inquiry_big_stat1.Size = new System.Drawing.Size(177, 21);
             this.lbl_inquiry_big_stat1.TabIndex = 3;
             this.lbl_inquiry_big_stat1.Text = "◆   إجمالي الاستعلامات: 0";
             // 
@@ -768,7 +765,7 @@
             this.lbl_inquiry_big_stat2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(200)))), ((int)(((byte)(220)))), ((int)(((byte)(210)))));
             this.lbl_inquiry_big_stat2.Location = new System.Drawing.Point(480, 160);
             this.lbl_inquiry_big_stat2.Name = "lbl_inquiry_big_stat2";
-            this.lbl_inquiry_big_stat2.Size = new System.Drawing.Size(155, 21);
+            this.lbl_inquiry_big_stat2.Size = new System.Drawing.Size(140, 21);
             this.lbl_inquiry_big_stat2.TabIndex = 4;
             this.lbl_inquiry_big_stat2.Text = "◆   مواعيد مؤكدة: 0";
             // 
@@ -780,7 +777,7 @@
             this.lbl_inquiry_big_stat3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(200)))), ((int)(((byte)(220)))), ((int)(((byte)(210)))));
             this.lbl_inquiry_big_stat3.Location = new System.Drawing.Point(480, 200);
             this.lbl_inquiry_big_stat3.Name = "lbl_inquiry_big_stat3";
-            this.lbl_inquiry_big_stat3.Size = new System.Drawing.Size(133, 21);
+            this.lbl_inquiry_big_stat3.Size = new System.Drawing.Size(122, 21);
             this.lbl_inquiry_big_stat3.TabIndex = 5;
             this.lbl_inquiry_big_stat3.Text = "◆   مرضى جدد: 0";
             // 
@@ -802,7 +799,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(15)))), ((int)(((byte)(15)))));
-            this.ClientSize = new System.Drawing.Size(1000, 680); // تم تعديل الحجم هنا
+            this.ClientSize = new System.Drawing.Size(976, 631);
             this.Controls.Add(this.pnl_inquiry_content);
             this.Controls.Add(this.pnl_inquiry_sidebar);
             this.Controls.Add(this.pnl_inquiry_header);

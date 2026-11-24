@@ -45,5 +45,10 @@ namespace IPI201_FIN
         {
 
         }
+
+        private void lbl_icon_user_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

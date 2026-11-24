@@ -17,12 +17,9 @@ namespace IPI201_FIN
             InitializeComponent();
         }
 
-        private void Form10_Load(object sender, EventArgs e)
-        {
+      
 
-        }
-
-        private void Form10_Load_1(object sender, EventArgs e)
+        private void btn_first_admin_save_Click(object sender, EventArgs e)
         {
 
         }

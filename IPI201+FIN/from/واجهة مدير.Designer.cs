@@ -171,6 +171,7 @@
             this.btn_schedule.TabIndex = 12;
             this.btn_schedule.Text = "📅 جدول";
             this.btn_schedule.UseVisualStyleBackColor = false;
+            this.btn_schedule.Click += new System.EventHandler(this.btn_schedule_Click);
             // 
             // btn_leave_requests
             // 
@@ -188,6 +189,7 @@
             this.btn_leave_requests.TabIndex = 13;
             this.btn_leave_requests.Text = "📋 طلبات اجازة";
             this.btn_leave_requests.UseVisualStyleBackColor = false;
+            this.btn_leave_requests.Click += new System.EventHandler(this.btn_leave_requests_Click);
             // 
             // btn_appointments
             // 
@@ -205,6 +207,7 @@
             this.btn_appointments.TabIndex = 14;
             this.btn_appointments.Text = "🕐 مواعيد";
             this.btn_appointments.UseVisualStyleBackColor = false;
+            this.btn_appointments.Click += new System.EventHandler(this.btn_appointments_Click);
             // 
             // btn_view_2
             // 
@@ -222,6 +225,7 @@
             this.btn_view_2.TabIndex = 15;
             this.btn_view_2.Text = "👁️ عرض";
             this.btn_view_2.UseVisualStyleBackColor = false;
+            this.btn_view_2.Click += new System.EventHandler(this.btn_view_2_Click);
             // 
             // btn_add
             // 
@@ -296,7 +300,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(8)))), ((int)(((byte)(15)))), ((int)(((byte)(40)))));
-            this.ClientSize = new System.Drawing.Size(709, 552);
+            this.ClientSize = new System.Drawing.Size(717, 552);
             this.Controls.Add(this.btn_approve_leave);
             this.Controls.Add(this.btn_delete);
             this.Controls.Add(this.btn_edit);

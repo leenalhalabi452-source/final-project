@@ -16,7 +16,7 @@ namespace IPI201_FIN
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new عيادات ());
+            Application.Run(new Form2  ());
 
             //tjk
         }

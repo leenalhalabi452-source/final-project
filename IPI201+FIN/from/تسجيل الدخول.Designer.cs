@@ -16,6 +16,7 @@
         private void InitializeComponent()
         {
             this.pnl_login_card = new System.Windows.Forms.Panel();
+            this.btn_login_create_admin = new System.Windows.Forms.Button();
             this.btn_login_login = new System.Windows.Forms.Button();
             this.txt_login_password = new System.Windows.Forms.TextBox();
             this.lbl_login_password = new System.Windows.Forms.Label();
@@ -29,7 +30,6 @@
             this.lbl_login_icon_shield_lock = new System.Windows.Forms.Label();
             this.lbl_login_icon_shield_check = new System.Windows.Forms.Label();
             this.lbl_login_icon_user = new System.Windows.Forms.Label();
-            this.btn_login_create_admin = new System.Windows.Forms.Button();
             this.pnl_login_card.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -47,10 +47,20 @@
             this.pnl_login_card.Controls.Add(this.lbl_login_server_name);
             this.pnl_login_card.Controls.Add(this.lbl_login_title);
             this.pnl_login_card.Location = new System.Drawing.Point(210, 49);
-            this.pnl_login_card.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.pnl_login_card.Margin = new System.Windows.Forms.Padding(2);
             this.pnl_login_card.Name = "pnl_login_card";
             this.pnl_login_card.Size = new System.Drawing.Size(255, 395);
             this.pnl_login_card.TabIndex = 0;
+            // 
+            // btn_login_create_admin
+            // 
+            this.btn_login_create_admin.Location = new System.Drawing.Point(59, 351);
+            this.btn_login_create_admin.Name = "btn_login_create_admin";
+            this.btn_login_create_admin.Size = new System.Drawing.Size(126, 29);
+            this.btn_login_create_admin.TabIndex = 10;
+            this.btn_login_create_admin.Text = "إنشاء حساب مدير ";
+            this.btn_login_create_admin.UseVisualStyleBackColor = true;
+            this.btn_login_create_admin.Click += new System.EventHandler(this.button1_Click);
             // 
             // btn_login_login
             // 
@@ -63,7 +73,7 @@
             this.btn_login_login.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
             this.btn_login_login.ForeColor = System.Drawing.Color.White;
             this.btn_login_login.Location = new System.Drawing.Point(19, 297);
-            this.btn_login_login.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btn_login_login.Margin = new System.Windows.Forms.Padding(2);
             this.btn_login_login.Name = "btn_login_login";
             this.btn_login_login.Size = new System.Drawing.Size(218, 37);
             this.btn_login_login.TabIndex = 9;
@@ -78,7 +88,7 @@
             this.txt_login_password.Font = new System.Drawing.Font("Segoe UI", 11F);
             this.txt_login_password.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(50)))), ((int)(((byte)(90)))));
             this.txt_login_password.Location = new System.Drawing.Point(19, 252);
-            this.txt_login_password.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txt_login_password.Margin = new System.Windows.Forms.Padding(2);
             this.txt_login_password.Name = "txt_login_password";
             this.txt_login_password.Size = new System.Drawing.Size(218, 27);
             this.txt_login_password.TabIndex = 8;
@@ -103,7 +113,7 @@
             this.txt_login_username.Font = new System.Drawing.Font("Segoe UI", 11F);
             this.txt_login_username.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(50)))), ((int)(((byte)(90)))));
             this.txt_login_username.Location = new System.Drawing.Point(19, 191);
-            this.txt_login_username.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txt_login_username.Margin = new System.Windows.Forms.Padding(2);
             this.txt_login_username.Name = "txt_login_username";
             this.txt_login_username.Size = new System.Drawing.Size(218, 27);
             this.txt_login_username.TabIndex = 6;
@@ -131,7 +141,7 @@
             this.btn_login_verify_server.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.btn_login_verify_server.ForeColor = System.Drawing.Color.White;
             this.btn_login_verify_server.Location = new System.Drawing.Point(19, 126);
-            this.btn_login_verify_server.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btn_login_verify_server.Margin = new System.Windows.Forms.Padding(2);
             this.btn_login_verify_server.Name = "btn_login_verify_server";
             this.btn_login_verify_server.Size = new System.Drawing.Size(218, 28);
             this.btn_login_verify_server.TabIndex = 4;
@@ -146,7 +156,7 @@
             this.txt_login_server_name.Font = new System.Drawing.Font("Segoe UI", 11F);
             this.txt_login_server_name.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(50)))), ((int)(((byte)(90)))));
             this.txt_login_server_name.Location = new System.Drawing.Point(19, 93);
-            this.txt_login_server_name.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txt_login_server_name.Margin = new System.Windows.Forms.Padding(2);
             this.txt_login_server_name.Name = "txt_login_server_name";
             this.txt_login_server_name.Size = new System.Drawing.Size(218, 27);
             this.txt_login_server_name.TabIndex = 3;
@@ -227,21 +237,11 @@
             this.lbl_login_icon_user.Text = "👤";
             this.lbl_login_icon_user.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // btn_login_create_admin
-            // 
-            this.btn_login_create_admin.Location = new System.Drawing.Point(59, 351);
-            this.btn_login_create_admin.Name = "btn_login_create_admin";
-            this.btn_login_create_admin.Size = new System.Drawing.Size(126, 29);
-            this.btn_login_create_admin.TabIndex = 10;
-            this.btn_login_create_admin.Text = "إنشاء حساب مدير ";
-            this.btn_login_create_admin.UseVisualStyleBackColor = true;
-            this.btn_login_create_admin.Click += new System.EventHandler(this.button1_Click);
-            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(155)))), ((int)(((byte)(125)))), ((int)(((byte)(210)))));
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
             this.ClientSize = new System.Drawing.Size(671, 455);
             this.Controls.Add(this.lbl_login_icon_key);
             this.Controls.Add(this.lbl_login_icon_shield_lock);
@@ -249,7 +249,7 @@
             this.Controls.Add(this.lbl_login_icon_user);
             this.Controls.Add(this.pnl_login_card);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.MaximizeBox = false;
             this.Name = "Form1";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;

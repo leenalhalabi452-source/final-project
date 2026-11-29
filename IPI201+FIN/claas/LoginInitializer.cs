@@ -120,7 +120,7 @@ namespace IPI201_FIN
                     MessageBox.Show("واجهة الاستعلام (قيد التصميم)");
                     break;
                 case "طبيب":
-                    // target = new DoctorForm();
+                     target = new عيادات();
                     MessageBox.Show("واجهة الطبيب (قيد التصميم)");
                     break;
                 case "طبيب أشعة":

@@ -122,6 +122,12 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="موظف.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="موظف.Designer.cs">
+      <DependentUpon>موظف.cs</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="from\FirstAdminForm.resx">
       <DependentUpon>FirstAdminForm.cs</DependentUpon>
     </EmbeddedResource>
@@ -159,6 +165,9 @@
       <Generator>ResXFileCodeGenerator</Generator>
       <SubType>Designer</SubType>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="موظف.resx">
+      <DependentUpon>موظف.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>

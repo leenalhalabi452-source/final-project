@@ -22,7 +22,6 @@
             this.lbl_icon_user = new System.Windows.Forms.Label();
             this.lbl_icon_logo = new System.Windows.Forms.Label();
             this.panelMain = new System.Windows.Forms.Panel();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
             this.btn_view = new System.Windows.Forms.Button();
             this.btn_schedule = new System.Windows.Forms.Button();
             this.btn_leave_requests = new System.Windows.Forms.Button();
@@ -32,6 +31,7 @@
             this.btn_edit = new System.Windows.Forms.Button();
             this.btn_delete = new System.Windows.Forms.Button();
             this.btn_approve_leave = new System.Windows.Forms.Button();
+            this.dataGridView1 = new System.Windows.Forms.DataGridView();
             this.panelTop.SuspendLayout();
             this.panelMain.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
@@ -126,16 +126,8 @@
             this.panelMain.Location = new System.Drawing.Point(2, 102);
             this.panelMain.Margin = new System.Windows.Forms.Padding(2);
             this.panelMain.Name = "panelMain";
-            this.panelMain.Size = new System.Drawing.Size(526, 441);
+            this.panelMain.Size = new System.Drawing.Size(526, 422);
             this.panelMain.TabIndex = 8;
-            // 
-            // dataGridView1
-            // 
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(14, 11);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(493, 310);
-            this.dataGridView1.TabIndex = 0;
             // 
             // btn_view
             // 
@@ -294,6 +286,14 @@
             this.btn_approve_leave.TabIndex = 19;
             this.btn_approve_leave.Text = "✅ موافقة إجازة";
             this.btn_approve_leave.UseVisualStyleBackColor = false;
+            // 
+            // dataGridView1
+            // 
+            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridView1.Location = new System.Drawing.Point(3, 332);
+            this.dataGridView1.Name = "dataGridView1";
+            this.dataGridView1.Size = new System.Drawing.Size(493, 85);
+            this.dataGridView1.TabIndex = 0;
             // 
             // Form2
             // 

@@ -7,7 +7,7 @@ namespace IPI201_FIN
     internal class Insert
     {
         public bool InsertUser(string full_name, string username, string password,
-            string role, string phone, string email, int age, string gender)
+            string role, string phone, string email, string  age, string gender)
         {
             List<SqlParameter> parameters = new List<SqlParameter>
             {

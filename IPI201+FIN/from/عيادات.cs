@@ -56,5 +56,10 @@ namespace IPI201_FIN
         {
 
         }
+
+        private void pnl_clinic_records_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }
